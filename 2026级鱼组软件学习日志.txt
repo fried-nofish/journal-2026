@@ -1,0 +1,39 @@
+2026级鱼组软件学习日志
+11.07：
+1.香橙派介绍 
+2.linux基本指令：
+	列出目录内容：ls 
+	显示出当前路径：pwd 
+	创建目录：mkdir 
+	删除：rm 删除目录：rm -r
+	复制：cp 
+	创建空文件夹（如果已有该文件夹则更新时间戳）：touch
+	.（当前目录） ..(上级目录)   cd..  :  返回上级目录	 
+11.15：
+	虚拟机wsl（ubuntu）：
+	wsl安装：wsl --install(默认安装ubuntu版本)
+	启用wsl：powershell里输入wsl  或  vscode启用
+11.20：
+	vscode与git：
+	vscode源代码管理内有三区：工作区、暂存区、本地仓库
+	工作区→暂存区：git add  暂存区→本地仓库：git commit
+	由本地提交到git仓库：git push+地址  拉取：gti pull+地址
+11.28：
+	python基本指令以及python在linux环境上的实现：
+	python的模块管理工具pip简单介绍
+	终端输入python3  执行脚本：python3 脚本.py
+12.5：
+1.gitigore：选择性忽略项目中的文件或目录
+		 .env：忽略所有带有,env的文件或目录
+		 /.env：忽略根目录中的,env
+2.gitattributes：放在项目里的普通文本文件，在里面写规则，告诉git遇到某类文件时该怎么处理
+			*text=auto  自动识别文本文件 自动换行   （*表示所有文件）
+			*.sh text eol=lf    (匹配所有以.sh结尾的文件    把匹配的文件当成文本    用lf表示每一行的结束)
+3.venv：虚拟环境	让不同项目各用各的 Python 第三方库，即使它们需要不同的版本
+	   创建虚拟环境：python3 -m venv  .venv	激活：source .venv/bin/activate
+4.requirements.txt：python目录的安装清单
+         		      拿到别人的项目后可以先激活自己的.venv再运行：python3 -m install -r requirements.txt  pip会照着清单把需要的库装进当前的.venv	
+			
+	
+	
+	
